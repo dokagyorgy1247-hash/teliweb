@@ -5,13 +5,28 @@ header{
     background-image:url(images.jpg) ;
     background-size: cover;
     background-origin: border-box;
-
+    
     height: 150px;
-
+    
+    
+}
+h2{
+    margin: 75px;
+    border: 75px;
+    color: aliceblue;
+    text-align: center;
 }
 h1{
     text-overflow: clip;
     color: brown;
     font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
     text-align: center;
+    text-decoration:dashed;
+    text-decoration: brown;
+    width: auto;
+    height: 400px;
+}
+div{
+    border-radius: 40px;
+    
 }
