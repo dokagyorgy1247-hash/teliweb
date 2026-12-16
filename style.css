@@ -1,0 +1,11 @@
+body{
+    background-color: rgb(252, 235, 215);
+}
+header{
+    background-image:url(images.jpg) ;
+    background-size: cover;
+    background-origin: border-box;
+
+    height: 150px;
+
+}
